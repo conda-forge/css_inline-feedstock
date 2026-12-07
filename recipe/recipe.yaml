@@ -1,5 +1,5 @@
 context:
-  version: "0.26.0"
+  version: "0.27.0"
 
 package:
   name: css_inline
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/css_inline/css_inline-${{ version }}.tar.gz
-  sha256: 26e3d0131ef8b286fb723e17e34d4cdf3787229e20c15c6f4090a2f2fdee3bec
+  sha256: 41017966e9a8e229aea03e6abd1b3487eed063dd590d55f172577b433f4c531d
 
 build:
   number: 0
