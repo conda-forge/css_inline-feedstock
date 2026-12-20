@@ -1,5 +1,5 @@
 context:
-  version: "0.29.1"
+  version: "1.0.0"
 
 package:
   name: css_inline
@@ -7,11 +7,11 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/css_inline/css_inline-${{ version }}.tar.gz
-  sha256: 2f3ea21351385229317bedb97db4e15fdad46f8739135d8ac28e3794906f031d
+  sha256: be0f5028f7e4eca4ae07711dd2ca4ac3eb0517dc15819d560da23c0cd797311d
 
 build:
   number: 0
-  skip: match(python, "<3.9")
+  skip: match(python, "<3.11")
   script:
     - ${{ PYTHON }} -m pip install . -vv
     - cargo-bundle-licenses --format yaml --output THIRDPARTY.yml
@@ -23,14 +23,14 @@ requirements:
         - python
         - cross-python_${{ target_platform }}
         - crossenv
-        - maturin >=1.1
+        - maturin >=1.9.2
     - ${{ compiler("rust") }}
     - ${{ compiler("c") }}
     - ${{ stdlib("c") }}
     - cargo-bundle-licenses
   host:
     - python
-    - maturin >=1.1
+    - maturin >=1.9.2
     - pip
   run:
     - python
@@ -48,7 +48,7 @@ about:
     - THIRDPARTY.yml
     - LICENSE
   homepage: https://github.com/Stranger6667/css-inline
-  repository: https://github.com/Stranger6667/css-inline/tree/master/bindings/python
+  repository: https://github.com/Stranger6667/css-inline/tree/master/crates/css-inline-python
 
 extra:
   recipe-maintainers:

@@ -9,7 +9,7 @@ Package license: MIT
 
 Summary: High-performance library for inlining CSS into HTML 'style' attributes
 
-Development: https://github.com/Stranger6667/css-inline/tree/master/bindings/python
+Development: https://github.com/Stranger6667/css-inline/tree/master/crates/css-inline-python
 
 Current build status
 ====================
